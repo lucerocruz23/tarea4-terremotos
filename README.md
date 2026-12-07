@@ -21,3 +21,10 @@ El conjunto de datos proviene del Servicio Geológico de los Estados Unidos (USG
    ```bash
    git clone [https://github.com/lucerocruz23/tarea4-terremotos.git](https://github.com/lucerocruz23/tarea4-terremotos.git)
    cd tarea4-terremotos
+
+
+**Nombre:** Lucero Cruz López
+**Curso:** Programación para el análisis de datos
+**Universidad:** Universidad Nacional Abierta y a Distancia
+
+
